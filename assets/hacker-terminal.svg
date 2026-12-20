@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="Animated SIRIMATH DEV hacker terminal">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b12"/>
+      <stop offset=".55" stop-color="#10102a"/>
+      <stop offset="1" stop-color="#071b22"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#00e5ff"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#00ffa3"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="screen"><rect x="24" y="24" width="952" height="282" rx="17"/></clipPath>
+  </defs>
+  <rect width="1000" height="330" rx="24" fill="url(#bg)"/>
+  <rect x="2" y="2" width="996" height="326" rx="22" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  <g clip-path="url(#screen)" opacity=".38" fill="#00ffa3" font-family="monospace" font-size="13">
+    <g>
+      <text x="50" y="30">0100101  101001  001011  101010  010101</text>
+      <text x="160" y="30">101101  010010  110010  001101</text>
+      <text x="290" y="30">001010  111000  010101  101100</text>
+      <text x="420" y="30">110101  001011  101010  010011</text>
+      <text x="550" y="30">010101  101010  001100  111010</text>
+      <text x="680" y="30">101001  010110  001010  110101</text>
+      <text x="810" y="30">001101  101010  010010  101101</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 260" dur="8s" repeatCount="indefinite"/>
+    </g>
+    <g opacity=".55">
+      <text x="80" y="75">101010 001101 110010</text><text x="300" y="130">001101 010101 111000</text>
+      <text x="600" y="95">110010 101001 001011</text><text x="760" y="190">010101 111000 101010</text>
+      <animateTransform attributeName="transform" type="translate" values="0 -180;0 150" dur="11s" repeatCount="indefinite"/>
+    </g>
+  </g>
+  <rect x="24" y="24" width="952" height="282" rx="17" fill="#080c14" fill-opacity=".76" stroke="#27334a"/>
+  <path d="M24 62H976" stroke="#27334a"/>
+  <circle cx="49" cy="43" r="6" fill="#ff5f57"/><circle cx="70" cy="43" r="6" fill="#febc2e"/><circle cx="91" cy="43" r="6" fill="#28c840"/>
+  <text x="500" y="47" text-anchor="middle" fill="#8794a8" font-family="monospace" font-size="12">sirimath@dev: ~/profile</text>
+  <g font-family="monospace" font-size="18">
+    <text x="58" y="105" fill="#00e5ff">$ whoami</text>
+    <text x="58" y="136" fill="#e5e7eb">SIRIMATH DEV <tspan fill="#8b5cf6">|</tspan> Developer &amp; Creator</text>
+    <text x="58" y="178" fill="#00e5ff">$ ./build-the-future.sh</text>
+    <text x="58" y="209" fill="#9ca3af">[OK] WhatsApp bots   [OK] Web apps   [OK] APIs</text>
+    <text x="58" y="240" fill="#9ca3af">[OK] Automation      [OK] Open-source ideas</text>
+    <text x="58" y="277" fill="#00ffa3">ACCESS GRANTED <tspan fill="#e5e7eb">— Keep building.</tspan></text>
+  </g>
+  <rect x="58" y="289" width="10" height="3" fill="#00e5ff" filter="url(#glow)">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+  <text x="942" y="286" text-anchor="end" fill="#64748b" font-family="monospace" font-size="11">SECURE SESSION // ONLINE</text>
+</svg>
