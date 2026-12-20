@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=Independent+Developer+%7C+Sri+Lanka;WhatsApp+Bots+%7C+Web+Apps+%7C+APIs;Building+ideas+into+real+projects;Always+learning.+Always+building." alt="Animated typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=900&color=00E5FF&center=true&vCenter=true&width=720&lines=Hey%2C+I'm+Sirimath.;Team+%3A+Dark+tech+zone;WhatsApp+Bots+%7C+Web+Building;Creative+Projects+%7C+Automation;Learning+today.+Building+tomorrow." alt="Animated typing introduction" />
 
 <br/><br/>
 
@@ -14,65 +14,84 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/STATUS-BUILDING%20COOL%20THINGS-00b894?style=for-the-badge&labelColor=111827" />
+<img src="https://img.shields.io/badge/TEAM-DARK%20TECH%20ZONE-111827?style=for-the-badge&labelColor=6d5dfc" />
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20BUILDING-00b894?style=for-the-badge&labelColor=111827" />
 
 </div>
 
 ---
 
-<h2 align="center">✦ LET'S BUILD SOMETHING PEOPLE REMEMBER ✦</h2>
-<p align="center">Bots, websites, APIs and tools — made with curiosity, creativity and code.</p>
+<h2 align="center">✦ IDEAS INTO CODE. CODE INTO REALITY. ✦</h2>
+<p align="center">Welcome to my corner of GitHub — a place for bot projects, web experiments and creative development.</p>
 
 ---
 
-## 01 / ABOUT
+## `01` // WHO AM I?
 
 ```bash
 sirimath@dev:~$ whoami
-> Sirimath — Developer & Creator
+> Sirimath
 
-sirimath@dev:~$ cat focus.txt
+sirimath@dev:~$ cat team.txt
+> Dark tech zone
+
+sirimath@dev:~$ cat interests.txt
 > WhatsApp bot development
-> Websites and web applications
-> APIs, integrations and automation
+> Web building and UI design
+> Automation and creative tools
 > Learning new technologies
 ```
 
-I'm a developer who enjoys turning ideas into useful digital projects. I build WhatsApp bots, web experiences, APIs and automation tools while continuously learning and improving.
+Hi! I'm **Sirimath**, part of **Dark tech zone**. I enjoy creating digital projects, exploring new ideas and turning concepts into working experiences.
 
-**Current projects:** Zara MD · SIRIMATH MD · AKIRA-MD
+- 🤖 Interested in WhatsApp bots and automation.
+- 🌐 Building websites and creative web interfaces.
+- 🧩 Exploring useful tools, APIs and integrations.
+- ⚡ Learning by experimenting and building.
+- 🌱 Focused on improving one project at a time.
 
 ---
 
-## 02 / WHAT I BUILD
+## `02` // MY PROJECTS
 
 <div align="center">
-<img src="assets/what-i-build.svg" width="100%" alt="WhatsApp bots, web experiences, APIs and tools" />
+<img src="assets/projects-showcase.svg" width="100%" alt="Sirimath project showcase: Zara MD, SMs B0M#er, Web Building and Bvg Bots" />
+</div>
+
+### Featured work
+
+| Project | Focus |
+|---|---|
+| **Zara MD** | WhatsApp bot development |
+| **SMs B0M#er** | Bot project |
+| **Web Building** | Websites and web interfaces |
+| **Bvg Bots** | Bot projects and automation |
+
+> Project descriptions are kept general until each repository has its own public details. Visit my repositories to see the available source code and updates.
+
+---
+
+## `03` // TECH STACK
+
+<div align="center">
+
+**LANGUAGES & WEB**
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,html,css&theme=dark" />
+
+**BACKEND & FRAMEWORKS**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,tailwind&theme=dark" />
+
+**TOOLS & PLATFORMS**
+
+<img src="https://skillicons.dev/icons?i=firebase,mongodb,git,github,linux,vscode,postman,vercel,railway&theme=dark" />
+
 </div>
 
 ---
 
-## 03 / TECH STACK
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=js,ts,python,html,css,java&theme=dark" />
-
-**Frameworks & Platforms**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,tailwind,bootstrap&theme=dark" />
-
-**Database, Cloud & Developer Tools**
-
-<img src="https://skillicons.dev/icons?i=firebase,mongodb,mysql,git,github,linux,vscode,postman,vercel,railway&theme=dark" />
-
-</div>
-
----
-
-## 04 / GITHUB PERFORMANCE
+## `04` // GITHUB PERFORMANCE
 
 <div align="center">
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sirimath-dev&show_icons=true&hide_border=true&rank_icon=github&bg_color=090d18&title_color=8b7cff&icon_color=00dcff&text_color=dce7f7" />
@@ -83,40 +102,24 @@ I'm a developer who enjoys turning ideas into useful digital projects. I build W
 
 ---
 
-## 05 / FEATURED PROJECTS
+## `05` // CONTRIBUTION ACTIVITY
 
 <div align="center">
-<a href="https://github.com/sirimath-dev/zara-full-org">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=sirimath-dev&repo=zara-full-org&hide_border=true&bg_color=090d18&title_color=8b7cff&icon_color=00dcff&text_color=dce7f7" />
-</a>
-</div>
-
-<div align="center">
-
-[![Explore repositories](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-View_on_GitHub-6d5dfc?style=for-the-badge&logo=github)](https://github.com/sirimath-dev?tab=repositories)
-
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution graph" />
 </div>
 
 ---
 
-## 06 / CONTRIBUTION ACTIVITY
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution graph" />
-</div>
-
----
-
-## 07 / CONNECT
+## `06` // CONNECT
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/sirimath-dev)
-[![Repositories](https://img.shields.io/badge/Projects-Explore-6d5dfc?style=for-the-badge&logo=github)](https://github.com/sirimath-dev?tab=repositories)
+<a href="https://github.com/sirimath-dev"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" /></a>
+<a href="https://github.com/sirimath-dev?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-6d5dfc?style=for-the-badge&logo=github" /></a>
 
-<br/>
+<br/><br/>
 
-**“Learn something. Build something. Make it better.”**
+**DARK TECH ZONE** · Keep creating. Keep improving.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06111c,45:21134b,100:06111c&height=130&section=footer" width="100%" />
 
