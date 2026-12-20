@@ -1,17 +1,3 @@
-UPLOAD INSTRUCTIONS
+Upload README.md and the complete assets folder into the ROOT of your public profile repository: sirimath-dev/sirimath-dev. Replace the existing README.md. Merge the GIF files into the existing assets folder (do not create assets/assets). Commit to main, then refresh your GitHub profile.
 
-1. Extract this ZIP.
-2. Open your public profile repository: sirimath-dev/sirimath-dev
-3. Upload README.md and the complete assets folder to the repository ROOT.
-4. Choose to replace the existing README.md if GitHub asks.
-5. Commit the changes to the main branch.
-6. Refresh your GitHub profile.
-
-Expected structure:
-sirimath-dev/
-  README.md
-  assets/
-    sirimath-cyber-banner.gif
-    terminal-loop.gif
-
-The GIFs animate directly inside the GitHub Profile README. GitHub does not run custom JavaScript/CSS in README files, so interactive web effects are not supported there. External stats images depend on their respective services being online.
+This package is only for the GitHub Profile README; it contains no website. The typing text is a real looping GIF animation.

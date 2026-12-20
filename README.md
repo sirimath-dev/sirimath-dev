@@ -2,8 +2,10 @@
 
 <img src="assets/sirimath-cyber-banner.gif" alt="Sirimath animated cyber banner" width="100%">
 
-# `SIRIMATH.exe`
+# `SIRIMATH`
 ### `DARK TECH ZONE`
+
+<img src="assets/typing-loop.gif" alt="Animated typing text" width="100%">
 
 **Bot Developer · Web Creator · Curious Builder**
 
