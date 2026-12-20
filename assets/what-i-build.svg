@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300">
+<defs>
+ <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10172b"/><stop offset="1" stop-color="#12102a"/></linearGradient>
+ <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00d9ff"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#00e5a8"/></linearGradient>
+</defs>
+<rect width="1100" height="300" rx="24" fill="#070b14"/>
+<g font-family="Arial,sans-serif">
+ <g>
+  <rect x="12" y="12" width="340" height="276" rx="20" fill="url(#g1)" stroke="#263c57"/>
+  <circle cx="54" cy="58" r="18" fill="#0b4250"/><text x="54" y="65" fill="#00e5ff" font-size="23" text-anchor="middle">⌘</text>
+  <text x="84" y="63" fill="#f1f5f9" font-size="23" font-weight="bold">WhatsApp Bots</text>
+  <text x="35" y="119" fill="#9fb0c8" font-size="17">Smart automation and useful</text><text x="35" y="145" fill="#9fb0c8" font-size="17">chat experiences.</text>
+  <rect x="35" y="194" width="270" height="52" rx="12" fill="#0b2530" stroke="#087f8d"/>
+  <text x="170" y="226" fill="#00e5ff" font-size="16" text-anchor="middle">BAILEYS • NODE.JS</text>
+ </g>
+ <g>
+  <rect x="380" y="12" width="340" height="276" rx="20" fill="url(#g1)" stroke="#3b2d66"/>
+  <circle cx="422" cy="58" r="18" fill="#302052"/><text x="422" y="65" fill="#c4a7ff" font-size="23" text-anchor="middle">⌘</text>
+  <text x="452" y="63" fill="#f1f5f9" font-size="23" font-weight="bold">Web Experiences</text>
+  <text x="403" y="119" fill="#9fb0c8" font-size="17">Responsive interfaces with</text><text x="403" y="145" fill="#9fb0c8" font-size="17">smooth motion and clean UI.</text>
+  <rect x="403" y="194" width="270" height="52" rx="12" fill="#211638" stroke="#7854c8"/>
+  <text x="538" y="226" fill="#c4a7ff" font-size="16" text-anchor="middle">HTML • CSS • JS</text>
+ </g>
+ <g>
+  <rect x="748" y="12" width="340" height="276" rx="20" fill="url(#g1)" stroke="#245b51"/>
+  <circle cx="790" cy="58" r="18" fill="#103d35"/><text x="790" y="65" fill="#5df2c2" font-size="23" text-anchor="middle">⌘</text>
+  <text x="820" y="63" fill="#f1f5f9" font-size="23" font-weight="bold">APIs & Tools</text>
+  <text x="771" y="119" fill="#9fb0c8" font-size="17">Integrations, backend logic</text><text x="771" y="145" fill="#9fb0c8" font-size="17">and developer utilities.</text>
+  <rect x="771" y="194" width="270" height="52" rx="12" fill="#102b28" stroke="#168c72"/>
+  <text x="906" y="226" fill="#5df2c2" font-size="16" text-anchor="middle">API • FIREBASE • CLOUD</text>
+ </g>
+</g>
+</svg>
