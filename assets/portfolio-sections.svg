@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650">
+<defs>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171923"/><stop offset="1" stop-color="#10131d"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5d63ef"/><stop offset="1" stop-color="#087eae"/></linearGradient>
+ <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9d4edd"/><stop offset="1" stop-color="#e94f9b"/></linearGradient>
+ <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#087f65"/><stop offset="1" stop-color="#1eaa79"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1120" height="650" rx="26" fill="#090b11"/>
+<!-- ring + build/ship/learn panel -->
+<rect x="18" y="18" width="1084" height="225" rx="24" fill="#101116" stroke="#222632"/>
+<text x="55" y="55" fill="#f1f5f9" font-family="Arial" font-size="17" font-weight="bold">Build. Ship. Learn.</text>
+<g transform="translate(175 137)" fill="none" stroke-linecap="round">
+ <circle r="75" stroke="#202a35" stroke-width="15"/><circle r="75" stroke="#f05c8c" stroke-width="15" stroke-dasharray="390 82" transform="rotate(-90)"/>
+ <circle r="54" stroke="#202a35" stroke-width="14"/><circle r="54" stroke="#4fd28b" stroke-width="14" stroke-dasharray="280 60" transform="rotate(-90)"/>
+ <circle r="34" stroke="#202a35" stroke-width="13"/><circle r="34" stroke="#4ea9f5" stroke-width="13" stroke-dasharray="170 44" transform="rotate(-90)"/>
+</g>
+<text x="175" y="143" text-anchor="middle" fill="#f8fafc" font-family="Arial" font-size="13" font-weight="bold">SIRIMATH</text>
+<g font-family="Arial">
+ <g><rect x="320" y="82" width="205" height="126" rx="20" fill="url(#panel)" stroke="#282d39"/><circle cx="347" cy="109" r="6" fill="#f05c8c"/><text x="365" y="114" fill="#f05c8c" font-size="13">BUILD</text><text x="342" y="151" fill="#f8fafc" font-size="23" font-weight="bold">Idea</text><text x="342" y="177" fill="#f8fafc" font-size="23" font-weight="bold">to code</text><path d="M342 193 Q390 170 430 187 T500 178" fill="none" stroke="#e95b92" stroke-width="3"/></g>
+ <g><rect x="548" y="82" width="205" height="126" rx="20" fill="url(#panel)" stroke="#282d39"/><circle cx="575" cy="109" r="6" fill="#4fd28b"/><text x="593" y="114" fill="#4fd28b" font-size="13">SHIP</text><text x="570" y="151" fill="#f8fafc" font-size="23" font-weight="bold">Real</text><text x="570" y="177" fill="#f8fafc" font-size="23" font-weight="bold">projects</text><path d="M570 193 Q610 205 650 185 T730 187" fill="none" stroke="#4fd28b" stroke-width="3"/></g>
+ <g><rect x="776" y="82" width="205" height="126" rx="20" fill="url(#panel)" stroke="#282d39"/><circle cx="803" cy="109" r="6" fill="#55b9ef"/><text x="821" y="114" fill="#55b9ef" font-size="13">LEARN</text><text x="798" y="151" fill="#f8fafc" font-size="23" font-weight="bold">Every</text><text x="798" y="177" fill="#f8fafc" font-size="23" font-weight="bold">day</text><path d="M798 193 Q840 175 885 188 T960 177" fill="none" stroke="#55b9ef" stroke-width="3"/></g>
+</g>
+<!-- what I build title -->
+<rect x="18" y="265" width="1084" height="42" rx="13" fill="#17191f" stroke="#252a35"/>
+<rect x="40" y="275" width="22" height="22" rx="7" fill="#28c77a"/>
+<text x="51" y="291" text-anchor="middle" fill="#fff" font-family="Arial" font-size="13" font-weight="bold">2</text>
+<text x="78" y="293" fill="#f1f5f9" font-family="Arial" font-size="17" font-weight="bold">What I build</text>
+<text x="1068" y="292" text-anchor="end" fill="#788397" font-family="Arial" font-size="11">BOTS · WEB · TOOLS</text>
+<!-- cards -->
+<g font-family="Arial">
+ <g><rect x="30" y="330" width="340" height="142" rx="22" fill="url(#panel)" stroke="#282d39"/><text x="55" y="366" fill="#f8fafc" font-size="20" font-weight="bold">Web building</text><text x="55" y="394" fill="#9da9bc" font-size="14">Modern websites and clean UI.</text><rect x="55" y="414" width="290" height="39" rx="10" fill="#121d32" stroke="#304e7e"/><rect x="69" y="426" width="115" height="8" rx="4" fill="#4388f4"/><rect x="69" y="439" width="190" height="5" rx="2" fill="#46536a"/></g>
+ <g><rect x="390" y="330" width="340" height="142" rx="22" fill="url(#panel)" stroke="#282d39"/><text x="415" y="366" fill="#f8fafc" font-size="20" font-weight="bold">Bot projects</text><text x="415" y="394" fill="#9da9bc" font-size="14">Chat automation and useful features.</text><rect x="415" y="414" width="290" height="39" rx="10" fill="#102a25" stroke="#246a58"/><rect x="430" y="423" width="165" height="11" rx="6" fill="#286b58"/><rect x="530" y="439" width="160" height="8" rx="4" fill="#37c88d"/></g>
+ <g><rect x="750" y="330" width="340" height="142" rx="22" fill="url(#panel)" stroke="#282d39"/><text x="775" y="366" fill="#f8fafc" font-size="20" font-weight="bold">APIs &amp; tools</text><text x="775" y="394" fill="#9da9bc" font-size="14">Integrations and developer utilities.</text><rect x="775" y="414" width="290" height="39" rx="10" fill="#21172f" stroke="#68458a"/><circle cx="804" cy="434" r="7" fill="#a87aff"/><path d="M814 434H1025" stroke="#8d6ad2" stroke-width="2" stroke-dasharray="5 5"/><circle cx="1038" cy="434" r="7" fill="#ee6eaa"/></g>
+</g>
+<!-- AI concept panel -->
+<rect x="18" y="500" width="1084" height="132" rx="22" fill="#0e1017" stroke="#242a36"/>
+<text x="560" y="529" text-anchor="middle" fill="#f1f5f9" font-family="Arial" font-size="16" font-weight="bold">A place for ideas to become projects.</text>
+<rect x="210" y="548" width="700" height="47" rx="24" fill="#171c29" stroke="#6354a8" stroke-width="2"/>
+<circle cx="239" cy="571" r="9" fill="#a77bff"/>
+<text x="263" y="577" fill="#d6deeb" font-family="Arial" font-size="15">Building something new...</text>
+<circle cx="878" cy="571" r="16" fill="#1688ee"/><path d="M872 571h12m-6-6 6 6-6 6" fill="none" stroke="#fff" stroke-width="2"/>
+</svg>
